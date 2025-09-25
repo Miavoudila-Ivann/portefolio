@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function() {
 function downloadCV() {
     // Créer un lien temporaire pour le téléchargement
     const link = document.createElement('a');
-    link.href = 'cv.pdf'; // Le fichier CV doit être dans le même dossier
+    link.href = 'public/cv .pdf'; // Le fichier CV
     link.download = 'CV_Miavoudila_Ivann.pdf';
     document.body.appendChild(link);
     link.click();
